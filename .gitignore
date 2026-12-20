@@ -1,0 +1,24 @@
+# Build outputs
+bin/
+obj/
+dist/
+publish/
+out/
+
+# IDE & editor files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Test reports & archives
+selftest_report.txt
+*.zip
+*.7z
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
